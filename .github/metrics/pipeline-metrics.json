@@ -3,13 +3,13 @@
   "successful_runs": 104,
   "failed_runs": 0,
   "cancelled_runs": 0,
-  "avg_duration_seconds": 33.97142857142857,
+  "avg_duration_seconds": 33.99047619047619,
   "workflows": {
     "Pipeline Monitoring & Metrics": {
       "runs": 75,
       "success": 74,
       "failure": 0,
-      "avg_duration": 36.68,
+      "avg_duration": 36.70666666666666,
       "null": 1,
       "success_rate": 98.66666666666667
     },
@@ -22,7 +22,7 @@
     }
   },
   "daily_runs": {
-    "2026-12-06": 3,
+    "2026-12-06": 4,
     "2026-12-05": 4,
     "2026-12-04": 3,
     "2026-12-03": 2,
@@ -51,10 +51,9 @@
     "2026-11-10": 4,
     "2026-11-09": 3,
     "2026-11-08": 4,
-    "2026-11-07": 5,
-    "2026-11-06": 1
+    "2026-11-07": 5
   },
-  "collection_time": "2026-12-06T14:46:14.321691",
+  "collection_time": "2026-12-06T23:40:49.713612",
   "median_duration_seconds": 34.0,
   "p95_duration_seconds": 45.0,
   "success_rate": 99.04761904761905,
