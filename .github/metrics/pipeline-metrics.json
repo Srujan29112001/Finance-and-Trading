@@ -1,27 +1,28 @@
 {
-  "total_runs": 105,
-  "successful_runs": 104,
+  "total_runs": 104,
+  "successful_runs": 103,
   "failed_runs": 0,
   "cancelled_runs": 0,
-  "avg_duration_seconds": 33.99047619047619,
+  "avg_duration_seconds": 34.07692307692308,
   "workflows": {
     "Pipeline Monitoring & Metrics": {
       "runs": 75,
       "success": 74,
       "failure": 0,
-      "avg_duration": 36.70666666666666,
+      "avg_duration": 36.72,
       "null": 1,
       "success_rate": 98.66666666666667
     },
     "Cost Monitoring & Optimization": {
-      "runs": 30,
-      "success": 30,
+      "runs": 29,
+      "success": 29,
       "failure": 0,
-      "avg_duration": 27.2,
+      "avg_duration": 27.24137931034483,
       "success_rate": 100.0
     }
   },
   "daily_runs": {
+    "2026-12-07": 1,
     "2026-12-06": 4,
     "2026-12-05": 4,
     "2026-12-04": 3,
@@ -51,11 +52,11 @@
     "2026-11-10": 4,
     "2026-11-09": 3,
     "2026-11-08": 4,
-    "2026-11-07": 5
+    "2026-11-07": 3
   },
-  "collection_time": "2026-12-06T23:40:49.713612",
+  "collection_time": "2026-12-07T04:50:52.926778",
   "median_duration_seconds": 34.0,
   "p95_duration_seconds": 45.0,
-  "success_rate": 99.04761904761905,
+  "success_rate": 99.03846153846155,
   "failure_rate": 0.0
 }
