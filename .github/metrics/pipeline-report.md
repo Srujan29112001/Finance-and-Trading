@@ -1,13 +1,13 @@
 # 📊 Pipeline Metrics Report
 
-**Generated:** 2026-12-12 12:38:25 UTC
+**Generated:** 2026-12-13 07:07:19 UTC
 
 ## Overall Statistics (Last 30 Days)
 
 | Metric | Value |
 |--------|-------|
-| Total Runs | 98 |
-| Successful | 97 (99.0%) |
+| Total Runs | 96 |
+| Successful | 95 (99.0%) |
 | Failed | 0 (0.0%) |
 | Cancelled | 0 |
 | Avg Duration | 0.6 min |
@@ -23,19 +23,19 @@
 | Workflow | Runs | Success Rate | Avg Duration |
 |----------|------|--------------|-------------|
 | Cost Monitoring & Optimization | 29 | 100.0% | 0.5 min |
-| Pipeline Monitoring & Metrics | 69 | 98.6% | 0.6 min |
+| Pipeline Monitoring & Metrics | 67 | 98.5% | 0.6 min |
 
 ## Daily Activity (Last 7 Days)
 
 | Date | Runs |
 |------|------|
-| 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
+| 2026-12-12 | 2 |
 | 2026-12-11 | 3 |
 | 2026-12-10 | 2 |
 | 2026-12-09 | 3 |
 | 2026-12-08 | 3 |
 | 2026-12-07 | 3 |
-| 2026-12-06 | 4 |
 
 ## 📈 Recommendations
 
