@@ -1,6 +1,6 @@
 # 📊 Pipeline Metrics Report
 
-**Generated:** 2026-12-13 07:07:19 UTC
+**Generated:** 2026-12-14 02:44:14 UTC
 
 ## Overall Statistics (Last 30 Days)
 
@@ -12,7 +12,7 @@
 | Cancelled | 0 |
 | Avg Duration | 0.6 min |
 | Median Duration | 0.6 min |
-| P95 Duration | 0.8 min |
+| P95 Duration | 0.7 min |
 
 ## Success Rate Indicator
 
@@ -22,20 +22,20 @@
 
 | Workflow | Runs | Success Rate | Avg Duration |
 |----------|------|--------------|-------------|
-| Cost Monitoring & Optimization | 29 | 100.0% | 0.5 min |
-| Pipeline Monitoring & Metrics | 67 | 98.5% | 0.6 min |
+| Cost Monitoring & Optimization | 30 | 100.0% | 0.5 min |
+| Pipeline Monitoring & Metrics | 66 | 98.5% | 0.6 min |
 
 ## Daily Activity (Last 7 Days)
 
 | Date | Runs |
 |------|------|
-| 2026-12-13 | 1 |
+| 2026-12-14 | 1 |
+| 2026-12-13 | 2 |
 | 2026-12-12 | 2 |
 | 2026-12-11 | 3 |
 | 2026-12-10 | 2 |
 | 2026-12-09 | 3 |
 | 2026-12-08 | 3 |
-| 2026-12-07 | 3 |
 
 ## 📈 Recommendations
 
