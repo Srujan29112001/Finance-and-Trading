@@ -1,32 +1,32 @@
 {
   "period": {
-    "start": "2026-11-21T03:27:36.798047",
-    "end": "2026-12-21T03:27:36.798058",
+    "start": "2026-11-22T05:01:24.654842",
+    "end": "2026-12-22T05:01:24.654854",
     "days": 30
   },
-  "total_minutes": 57.72,
+  "total_minutes": 57.15,
   "estimated_cost": 0.46,
   "billable_minutes": 0,
   "actual_cost": 0.0,
-  "free_tier_used": 57.72,
+  "free_tier_used": 57.15,
   "workflows": {
     "Cost Monitoring & Optimization": {
-      "runs": 31,
-      "minutes": 14.350000000000001,
-      "cost": 0.11480000000000004
+      "runs": 30,
+      "minutes": 13.91666666666667,
+      "cost": 0.11133333333333338
     },
     "Pipeline Monitoring & Metrics": {
-      "runs": 68,
-      "minutes": 43.36666666666667,
-      "cost": 0.3469333333333333
+      "runs": 67,
+      "minutes": 43.233333333333334,
+      "cost": 0.3458666666666667
     }
   },
   "runners": {
-    "ubuntu": 57.71666666666666,
+    "ubuntu": 57.14999999999999,
     "windows": 0,
     "macos": 0
   },
-  "avg_minutes_per_day": 1.92,
+  "avg_minutes_per_day": 1.9,
   "projected_monthly_cost": 0.46,
-  "collection_time": "2026-12-21T03:27:36.798073"
+  "collection_time": "2026-12-22T05:01:24.654869"
 }
