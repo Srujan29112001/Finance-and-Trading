@@ -1,30 +1,30 @@
 # 💰 GitHub Actions Cost Report
 
-**Period:** 2026-11-22 to 2026-12-22 (30 days)
-**Generated:** 2026-12-22 05:01:24 UTC
+**Period:** 2026-11-23 to 2026-12-23 (30 days)
+**Generated:** 2026-12-23 04:18:33 UTC
 
 ## Cost Summary
 
 | Metric | Value |
 |--------|-------|
-| Total Minutes Used | 57.1 min |
-| Free Tier Used | 57.1 min |
+| Total Minutes Used | 58.2 min |
+| Free Tier Used | 58.2 min |
 | Billable Minutes | 0.0 min |
-| **Estimated Monthly Cost** | **$0.46** |
+| **Estimated Monthly Cost** | **$0.47** |
 | Avg Minutes/Day | 1.9 min |
 
 ## Cost by Workflow
 
 | Workflow | Runs | Minutes | Est. Cost |
 |----------|------|---------|-----------|
-| Pipeline Monitoring & Metrics | 67 | 43.2 | $0.35 |
-| Cost Monitoring & Optimization | 30 | 13.9 | $0.11 |
+| Pipeline Monitoring & Metrics | 67 | 43.6 | $0.35 |
+| Cost Monitoring & Optimization | 31 | 14.7 | $0.12 |
 
 ## Runner Usage
 
 | Runner Type | Minutes | Percentage |
 |-------------|---------|------------|
-| Ubuntu (Linux) | 57.1 | 100.0% |
+| Ubuntu (Linux) | 58.2 | 100.0% |
 | Windows | 0.0 | 0.0% |
 | macOS | 0.0 | 0.0% |
 
@@ -37,8 +37,8 @@
 | Timeframe | Estimated Cost |
 |-----------|----------------|
 | Weekly | $0.12 |
-| Monthly | $0.46 |
-| Yearly | $5.52 |
+| Monthly | $0.47 |
+| Yearly | $5.64 |
 
 ## Free Tier Status
 
